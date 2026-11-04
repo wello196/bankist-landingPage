@@ -9,7 +9,7 @@ Bankist is a modern, minimalist landing page for a fictional 100% digital bankin
 ## 🚀 Live Demo
 
 Interact with the live application directly in your browser:
-*   **Link:** [Deploy Link Here]
+*   **Link:** [https://bankist-landing-page-two.vercel.app/]
 
   ---
 
